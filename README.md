@@ -94,7 +94,7 @@ Dense (15 units, Softmax)
 ## 🚀 How to Run (Google Colab)
 
 1. Open `Plant_Disease_Detection_XAI.ipynb` in **Google Colab** and select a **T4 GPU** runtime (`Runtime → Change runtime type → T4 GPU`).
-2. Place `plantdisease.zip` in your Google Drive at:
+2. Place `[plantdisease.zip](https://drive.google.com/file/d/1DIiVUWUGrmi5zloh2XLGJwnFrw4V1US6/view?usp=sharing)` in your Google Drive at:
 
    ```text
    /content/drive/MyDrive/DL/Project 1/plantdisease.zip
