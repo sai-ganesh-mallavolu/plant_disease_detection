@@ -91,16 +91,6 @@ Dense (15 units, Softmax)
 
 ---
 
-## 🌐 Live Web App Demo (Flask + ngrok)
-
-The notebook includes a background **Flask** server connected to a public **ngrok** URL:
-
-1. Upload a leaf image (`JPG`, `JPEG`, or `PNG`).
-2. View the **Predicted Class** and **Confidence Score (%)**.
-3. Inspect the **Grad-CAM Explanation** heatmap overlaid on the uploaded leaf.
-
----
-
 ## 🚀 How to Run (Google Colab)
 
 1. Open `Plant_Disease_Detection_XAI.ipynb` in **Google Colab** and select a **T4 GPU** runtime (`Runtime → Change runtime type → T4 GPU`).
@@ -142,5 +132,4 @@ The notebook includes a background **Flask** server connected to a public **ngro
 
 **Mallavolu Sai Ganesh**
 
-* GitHub: [sai-ganesh-mallavolu](https://github.com/sai-ganesh-mallavolu)
 * Email: `mallavolusaiganesh@gmail.com`
